@@ -1,0 +1,8 @@
+com\venned\customCosmetics\Main.class
+com\venned\customCosmetics\build\PlayerData.class
+com\venned\customCosmetics\task\TaskVisual.class
+com\venned\customCosmetics\Main$1.class
+com\venned\customCosmetics\task\TaskVisual$ArmorPair.class
+com\venned\customCosmetics\gui\EquipGUI.class
+com\venned\customCosmetics\manager\PlayerDataManager.class
+com\venned\customCosmetics\commands\MainCommand.class

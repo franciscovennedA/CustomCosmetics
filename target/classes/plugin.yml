@@ -1,0 +1,7 @@
+name: CustomCosmetics
+version: '1.0-SNAPSHOT'
+main: com.venned.customCosmetics.Main
+api-version: '1.21'
+commands:
+  cosmetic:
+    description: Main Command
